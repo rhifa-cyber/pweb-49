@@ -16,9 +16,9 @@ Universitas: Universitas Bumigora
 | No. | Nama | NIM | Tugas |
 |---|---|---|---|
 | 1 | Rhifalina Hasanah | 25010110049 | Project dan Konfigurasi |
-| 2 | Hadri | [NIM Hadri] | Login dan Autentikasi |
-| 3 | Ophine | [NIM Ophine] | Manajemen Kategori |
-| 4 | Wayan | [NIM Wayan] | Manajemen Produk |
+| 2 | Hadri | 250101100 | Login dan Autentikasi |
+| 3 | Benita Josephine | 25010110019 | Manajemen Kategori |
+| 4 | I Wayan Widya | 250101100 | Manajemen Produk |
 
 ## Teknologi yang Digunakan
 
